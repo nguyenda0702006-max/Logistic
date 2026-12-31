@@ -1,0 +1,34 @@
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.deps.json
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.dll
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.pdb
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\DAL.dll
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\Model.dll
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\DAL.pdb
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\Model.pdb
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.Up2Date
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.dll
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\refint\BLL.dll
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.pdb
+D:\dowload\QuanLyLogistics (8)\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\ref\BLL.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.deps.json
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\BLL.pdb
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\DAL.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\Model.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\DAL.pdb
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\bin\Debug\net6.0\Model.pdb
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.AssemblyReference.cache
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.AssemblyInfoInputs.cache
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.AssemblyInfo.cs
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.CoreCompileInputs.cache
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.csproj.Up2Date
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\refint\BLL.dll
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\BLL.pdb
+D:\Phát triên hdv\QuanLyLogistics moi\QuanLyLogistics\Admin\BLL\obj\Debug\net6.0\ref\BLL.dll
